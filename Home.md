@@ -1,1 +1,1 @@
-Welcome to the rosenpass wiki!
+Welcome to the Rosenpass wiki!
